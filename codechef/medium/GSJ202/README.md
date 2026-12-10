@@ -22,7 +22,7 @@ Click on  **Submit**  in the IDE to proceed.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T09:10:22.155Z  
+**Submitted:** 2026-12-10T13:21:15.573Z  
 
 ```java
 // Click 'Submit' to view the result
